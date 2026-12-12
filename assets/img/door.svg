@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" role="img"><title>דלת כניסה עם רוחב מעבר חופשי, ידית נוחה ושטח תמרון לפני הדלת</title><rect width="640" height="360" rx="22" fill="#F4F7FB"/>
+<rect x="230" y="50" width="180" height="250" fill="#fff" stroke="#0F2F5C" stroke-width="4"/><rect x="245" y="65" width="150" height="235" fill="#DCE7F5"/>
+<rect x="365" y="170" width="22" height="8" rx="3" fill="#0F2F5C"/>
+<line x1="245" y1="320" x2="395" y2="320" stroke="#F2B134" stroke-width="4"/><polygon points="245,320 258,313 258,327" fill="#F2B134"/><polygon points="395,320 382,313 382,327" fill="#F2B134"/>
+<circle cx="320" cy="320" r="0" /><ellipse cx="510" cy="270" rx="70" ry="28" fill="none" stroke="#1F4E8C" stroke-width="3" stroke-dasharray="8 6"/>
+<circle cx="510" cy="252" r="14" fill="none" stroke="#0F2F5C" stroke-width="4"/><circle cx="510" cy="222" r="8" fill="#0F2F5C"/>
+<line x1="20" y1="300" x2="620" y2="300" stroke="#0F2F5C" stroke-width="3"/></svg>

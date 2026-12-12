@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" role="img"><title>רמפה עם מעקה דו־צדדי ומשטח מנוחה בכניסה לבניין</title><rect width="640" height="360" rx="22" fill="#EEF3FA"/>
+<rect x="380" y="70" width="220" height="230" fill="#fff" stroke="#0F2F5C" stroke-width="3"/><rect x="470" y="190" width="60" height="110" fill="#1F4E8C"/>
+<polygon points="60,300 330,300 330,190 300,190" fill="#DCE7F5" stroke="#0F2F5C" stroke-width="3"/><rect x="330" y="190" width="50" height="110" fill="#DCE7F5" stroke="#0F2F5C" stroke-width="3"/>
+<line x1="70" y1="270" x2="300" y2="160" stroke="#F2B134" stroke-width="6" stroke-linecap="round"/><line x1="300" y1="160" x2="380" y2="160" stroke="#F2B134" stroke-width="6" stroke-linecap="round"/>
+<circle cx="205" cy="205" r="16" fill="none" stroke="#0F2F5C" stroke-width="5"/><circle cx="205" cy="168" r="9" fill="#0F2F5C"/><path d="M205 178 v22 h18 l8 18" fill="none" stroke="#0F2F5C" stroke-width="5" stroke-linecap="round"/>
+<line x1="40" y1="300" x2="610" y2="300" stroke="#0F2F5C" stroke-width="3"/></svg>
