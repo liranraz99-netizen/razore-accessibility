@@ -1,0 +1,39 @@
+# יועץ נגישות מתו״ס ונגישות השירות
+
+> יועץ נגישות: נספח נגישות להיתר, חוות דעת לטופס 4, סקר בניין קיים, רישוי עסקים ונגישות אתרים לפי ת״י 5568. בפיקוח ד״ר לירן רז, 03-6022210.
+
+האתר שייך לקבוצת רזאור · ויטל הררי (רזאור הנדסה וייעוץ בע״מ). הליווי המקצועי בהובלת ד״ר לירן רז.
+טלפון: 03-6022210 · דוא״ל: info@razore.co.il
+
+- [דף הבית](https://liranraz99-netizen.github.io/razore-accessibility/): יועץ נגישות: נספח נגישות להיתר, חוות דעת לטופס 4, סקר בניין קיים, רישוי עסקים ונגישות אתרים לפי ת״י 5568. בפיקוח ד״ר לירן רז, 03-6022210.
+
+## עמודים עיקריים
+
+- [דף הבית](https://liranraz99-netizen.github.io/razore-accessibility/index.html): יועץ נגישות: נספח נגישות להיתר, חוות דעת לטופס 4, סקר בניין קיים, רישוי עסקים ונגישות אתרים לפי ת״י 5568. בפיקוח ד״ר לירן רז, 03-6022210.
+- [כל השירותים](https://liranraz99-netizen.github.io/razore-accessibility/services.html): שירותי ייעוץ נגישות של רזאור: נספח נגישות להיתר, חוות דעת לטופס 4, סקר בניין קיים, רישוי עסקים, נגישות השירות ונגישות אתרים.
+- [נספח נגישות להיתר](https://liranraz99-netizen.github.io/razore-accessibility/service-permit-annex.html): נספח נגישות לבקשה להיתר: תכנון התאמות לפי חלק ח׳1 בתקנות התכנון והבנייה ות״י 1918, וחוות דעת מורשה נגישות מתו״ס לוועדה.
+- [חוות דעת לטופס 4 ותעודת גמר](https://liranraz99-netizen.github.io/razore-accessibility/service-completion.html): בדיקת נגישות בשטח בסיום הבנייה, רשימת ליקויים לקבלן וחוות דעת מורשה נגישות מתו״ס לתעודת גמר ולאישור אכלוס.
+- [סקר נגישות לבניין קיים](https://liranraz99-netizen.github.io/razore-accessibility/service-existing-survey.html): סקר נגישות לבניין קיים לפי תקנות שוויון זכויות (התאמות נגישות למקום ציבורי שהוא בניין קיים), התשע״ב–2011: ממצאים, תוכנית התאמות ופטורים.
+- [נגישות לעסק ורישוי עסקים](https://liranraz99-netizen.github.io/razore-accessibility/service-business-license.html): נגישות ברישוי עסקים לפי סעיף 8ב לחוק רישוי עסקים וצו רישוי עסקים (הוכחת נגישות), התשפ״ב–2022: איזה מסלול חל על העסק, ומה מגישים.
+- [נגישות השירות](https://liranraz99-netizen.github.io/razore-accessibility/service-service-accessibility.html): נגישות השירות לפי תקנות שוויון זכויות (התאמות נגישות לשירות), התשע״ג–2013: אמצעי עזר, נהלים, הדרכת עובדים, מידע נגיש ורכז נגישות.
+- [נגישות אתרי אינטרנט](https://liranraz99-netizen.github.io/razore-accessibility/service-web.html): בדיקת נגישות לאתר אינטרנט לפי ת״י 5568 ותקנה 35 לתקנות נגישות השירות: בדיקה אוטומטית וידנית, דוח ליקויים, הנחיות למפתחים והצהרת נגישות.
+- [מוסדות חינוך ומבני ציבור](https://liranraz99-netizen.github.io/razore-accessibility/service-education.html): ייעוץ נגישות לבתי ספר, גני ילדים ומבני ציבור: תכנון חדש, התאמות בבניין קיים, נגישות השירות ופתרונות לחצר ולמגרש.
+- [כל החקיקה והתקנים](https://liranraz99-netizen.github.io/razore-accessibility/regulations.html): חקיקה ותקני נגישות: חוק השוויון, תקנות בניינים חדשים וקיימים, תקנות השירות, ת״י 1918, ת״י 5568 ורישוי עסקים.
+- [חוק השוויון](https://liranraz99-netizen.github.io/razore-accessibility/reg-law.html): חוק שוויון זכויות לאנשים עם מוגבלות: פרק הנגישות, התקנות שהותקנו מכוחו, מורשי הנגישות, אישורי נגישות וקנסות מנהליים.
+- [תקנות בניינים חדשים](https://liranraz99-netizen.github.io/razore-accessibility/reg-new-buildings.html): תקנות הנגישות לבניין חדש: חלק ח׳1 בתוספת השנייה לתקנות התכנון והבנייה (בקשה להיתר, תנאיו ואגרות), התש״ל–1970, פרק א׳ בניין ציבורי ופרק ב׳ מגורים.
+- [תקנות בניין קיים](https://liranraz99-netizen.github.io/razore-accessibility/reg-existing-buildings.html): תקנות שוויון זכויות (התאמות נגישות למקום ציבורי שהוא בניין קיים), התשע״ב–2011: למי הן חלות, מי אחראי, ופטורים.
+- [תקנות נגישות השירות](https://liranraz99-netizen.github.io/razore-accessibility/reg-service.html): תקנות שוויון זכויות לאנשים עם מוגבלות (התאמות נגישות לשירות), התשע״ג–2013: מה הן כוללות, מורשה נגישות השירות ותקנה 35 לאינטרנט.
+- [ת״י 1918](https://liranraz99-netizen.github.io/razore-accessibility/reg-1918.html): ת״י 1918, נגישות הסביבה הבנויה: חלק 1 עקרונות, חלק 2 סביבה חיצונית, חלקים 3.1 ו־3.2 פנים הבניין, חלק 4 תקשורת וחלק 5.1 אכסון.
+- [ת״י 5568](https://liranraz99-netizen.github.io/razore-accessibility/reg-5568.html): ת״י 5568, קווים מנחים לנגישות תכנים באינטרנט: הקשר ל־WCAG, רמה AA, תקנה 35 לתקנות נגישות השירות והצהרת נגישות.
+- [רישוי עסקים](https://liranraz99-netizen.github.io/razore-accessibility/reg-business-license.html): נגישות ברישוי עסקים: סעיף 8ב לחוק רישוי עסקים, צו רישוי עסקים (הוכחת נגישות), התשפ״ב–2022, המסלולים, ההצהרה העצמית והפטורים.
+- [מאמרים](https://liranraz99-netizen.github.io/razore-accessibility/articles.html): מאמרים על נגישות מבנים, עסקים ואתרים: מורשה מתו״ס, היתר, גמר, בניין קיים, רישוי עסקים ועוד.
+- [ערים](https://liranraz99-netizen.github.io/razore-accessibility/cities.html): יועץ נגישות מורשה בערים בישראל: תל אביב, ירושלים, חיפה, פתח תקווה ועוד. נספח נגישות, טופס 4, בניין קיים ורישוי עסקים.
+- [שאלות ותשובות](https://liranraz99-netizen.github.io/razore-accessibility/faq.html): שאלות ותשובות על ייעוץ נגישות: מורשה מתו״ס, נספח נגישות, טופס 4, בניין קיים, רישוי עסקים ונגישות אתרים.
+- [אודות](https://liranraz99-netizen.github.io/razore-accessibility/expert.html): ד״ר לירן רז וקבוצת רזאור הנדסה וייעוץ: ליווי מקצועי מול רשויות, מחקר שפורסם בביקורת עמיתים.
+- [הצעת מחיר](https://liranraz99-netizen.github.io/razore-accessibility/contact.html): פנייה לרזאור הנדסה וייעוץ: רזאור · נגישות מבנים ושירות. הצעת מחיר במענה מהיר בימי העבודה, טלפון 03-6022210.
+
+## מידע נוסף
+
+- [מפת האתר](https://liranraz99-netizen.github.io/razore-accessibility/sitemap.xml)
+- [הצהרת נגישות](https://liranraz99-netizen.github.io/razore-accessibility/accessibility.html)
+- [מדיניות פרטיות](https://liranraz99-netizen.github.io/razore-accessibility/privacy.html)
